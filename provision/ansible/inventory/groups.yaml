@@ -1,0 +1,6 @@
+all:
+  children:
+    kubernetes:
+      children:
+        master:
+        workers:
